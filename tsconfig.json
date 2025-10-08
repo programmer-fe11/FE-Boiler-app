@@ -1,0 +1,42 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "useDefineForClassFields": true,
+    "module": "ESNext",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "skipLibCheck": true,
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "moduleDetection": "force",
+    "noEmit": true,
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true,
+    "noUncheckedSideEffectImports": true,
+    "resolveJsonModule": true,
+    "types": [
+      "cypress",
+      "mocha",
+      "@microtsm/cli/client",
+      "@tagsamurai/fats-api-services",
+      "@fewangsit/wangsvue-fats"
+    ],
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["src/*"],
+      "@tagsamurai/fats-api-services/*": [
+        "node_modules/@tagsamurai/fats-api-services/*"
+      ],
+      "@fewangsit/wangsvue-fats/*": ["node_modules/@fewangsit/wangsvue-fats/*"]
+    }
+  },
+  "include": [
+    "**/*.d.ts",
+    "**/*.ts",
+    "microtsm.config.*",
+    "src/**/*",
+    "src/**/*.vue"
+  ],
+  "exclude": ["node_modules"]
+}
