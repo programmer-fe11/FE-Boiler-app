@@ -7,8 +7,12 @@ const { breadcrumbs } = useBreadcrumbStore();
 
 const tabMenus: MenuItem[] = [
   {
-    label: 'Home',
-    route: 'home',
+    label: 'Asset Name',
+    route: 'asset-name',
+  },
+  {
+    label: 'Brand',
+    route: 'brand',
   },
   {
     label: 'Another Page',

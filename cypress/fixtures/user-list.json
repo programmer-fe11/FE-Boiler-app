@@ -1,18 +1,69 @@
 {
   "status": 200,
-  "message": "Successfully get member list",
+  "message": "Success get brand!",
   "data": {
-    "totalRecords": 1,
+    "totalRecords": 364,
     "data": [
       {
-        "_id": "675c1c9563710519e9e9bfa8",
-        "key": 36,
-        "profilePictureBig": "/members/1735785084341-big.webp",
-        "profilePictureMedium": "/members/1735785084341-medium.webp",
-        "profilePictureSmall": "/members/1735785084341-small.webp",
-        "nickName": "BE1",
-        "teams": ["BE", "UIUX", "QC", "MOB", "FE", "DEV", "TW", "IOT"],
-        "email": "be1@mailnesia.com"
+        "_id": "66582406e5a971d15a24f2d0",
+        "key": 365,
+        "name": "Acer",
+        "updatedAt": "2025-05-20T08:49:43.763Z",
+        "models": [
+          {
+            "_id": "67b5b252197c83b0f87b26d2",
+            "name": "a",
+            "key": 550
+          },
+          {
+            "_id": "67b5b252197c83b0f87b26d5",
+            "name": "b",
+            "key": 551
+          },
+          {
+            "_id": "67b5b252197c83b0f87b26c9",
+            "name": "c",
+            "key": 547
+          },
+          {
+            "_id": "67b5b252197c83b0f87b26cf",
+            "name": "d",
+            "key": 549
+          },
+          {
+            "_id": "67b5b252197c83b0f87b26cc",
+            "name": "e",
+            "key": 548
+          }
+        ],
+        "totalAssets": 10,
+        "category": [
+          {
+            "_id": "66909fb666803935c8990279",
+            "name": "Alat Testing",
+            "key": 283
+          },
+          {
+            "_id": "66a05e31a8ca925d0b000f49",
+            "name": "Alias Name Baru 2",
+            "key": 298
+          },
+          {
+            "_id": "66a05e31a8ca925d0b000f6d",
+            "name": "Alias Name Baru 1",
+            "key": 299
+          },
+          {
+            "_id": "671affbecb5a3b0dce0e555e",
+            "name": "AAAAAAAAAAAAAAAAAA",
+            "key": 327
+          },
+          {
+            "_id": "6760f52a530f4272b41766c5",
+            "name": "AIR MUKA BUMI",
+            "key": 328
+          }
+        ]
       }
     ]
   }

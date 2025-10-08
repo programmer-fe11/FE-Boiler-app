@@ -1,26 +1,14 @@
 describe('/home', () => {
   beforeEach(() => {
-    cy.visit('/home');
-    cy.intercept('GET', 'user*', { fixture: 'user-list' });
+    cy.visit('/brand');
+    cy.intercept('GET', '**//v2/brands*', { fixture: 'user-list' });
   });
 
   it('should have correct breadcrumb', () => {
     cy.getByName('breadcrumb').within(() => {
-      cy.contains('Wangs');
-      cy.contains('Home');
+      cy.contains('Settings');
+      cy.contains('Asset');
+      cy.contains('Brand');
     });
-  });
-
-  it('navigate to another page and should have correct breadcrumb', () => {
-    cy.get('wangs-tab-menu').within(() => {
-      cy.contains('Another Page').click();
-    });
-
-    cy.getByName('breadcrumb').within(() => {
-      cy.contains('Wangs');
-      cy.contains('Another Page');
-    });
-
-    cy.contains('Hello from Another Tab');
   });
 });

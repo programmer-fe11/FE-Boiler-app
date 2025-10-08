@@ -4,18 +4,18 @@ import { createRouter, createWebHistory, RouteRecordRaw } from 'vue-router';
 const routes: Readonly<RouteRecordRaw[]> = [
   {
     path: '/',
-    component: (): Promise<Component> => import('@/layout/ExampleLayout.vue'),
-    redirect: '/home',
+    component: (): Promise<Component> => import('@/layout/BrandLayout.vue'),
+    redirect: '/brand',
     children: [
       {
-        path: 'home',
-        name: 'ExampleView',
-        component: (): Promise<Component> => import('@/views/ExampleView.vue'),
+        path: 'brand',
+        name: 'BrandView',
+        component: (): Promise<Component> => import('@/views/BrandView.vue'),
       },
       {
         path: 'another-page',
-        name: 'AnotherExampleView',
-        component: (): Promise<Component> => import('@/views/ExampleView2.vue'),
+        name: 'AnotherBrandView',
+        component: (): Promise<Component> => import('@/views/BrandView2.vue'),
       },
     ],
   },

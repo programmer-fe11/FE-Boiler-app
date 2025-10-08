@@ -11,9 +11,11 @@ import { MenuItem } from '@fewangsit/wangsvue-fats/menuitem';
 import { Member } from '@/types/member.type';
 import router from '@/router';
 import DialogDeleteUser from './DialogDeleteUser/DialogDeleteUser.vue';
-import ExampleModuleTableFilter from './ExampleModuleTableFilter.vue';
-import ExampleModuleHeader from './ExampleModuleHeader.vue';
-import UserServices from '@/components/services/example.service';
+import BrandTableFilter from './BrandTableFilter.vue';
+import BrandHeader from './BrandHeader.vue';
+
+import { GetBrandListAssetQueryParameter } from '@tagsamurai/fats-api-services/src/dto/settingsBrand.dto';
+import { SettingBrandService } from '@tagsamurai/fats-api-services';
 
 const selectedUser = shallowRef<Member>();
 const showDeleteUserDialog = shallowRef<boolean>(false);
@@ -40,7 +42,7 @@ const tableColumns = computed<TableColumn[]>(() => {
   return [
     {
       field: 'nickName',
-      header: 'Name',
+      header: 'Brand',
       sortable: true,
       reorderable: false,
       fixed: true,
@@ -53,13 +55,39 @@ const tableColumns = computed<TableColumn[]>(() => {
     },
     {
       field: 'email',
-      header: 'Email',
+      header: 'Category',
       sortable: true,
       fixed: true,
     },
     {
       field: 'teams',
-      header: 'Teams',
+      header: 'Model/Type',
+      sortable: false,
+      bodyComponent: (data: Member): TableCellComponent => ({
+        component: BadgeGroup,
+        props: {
+          labels: data.teams,
+          limit: 2,
+          headerLabel: 'Teams',
+        },
+      }),
+    },
+    {
+      field: 'Total Asset',
+      header: 'Total Asset',
+      sortable: false,
+      bodyComponent: (data: Member): TableCellComponent => ({
+        component: BadgeGroup,
+        props: {
+          labels: data.teams,
+          limit: 2,
+          headerLabel: 'Teams',
+        },
+      }),
+    },
+    {
+      field: 'Last Modified',
+      header: 'Last Modified',
       sortable: false,
       bodyComponent: (data: Member): TableCellComponent => ({
         component: BadgeGroup,
@@ -74,12 +102,11 @@ const tableColumns = computed<TableColumn[]>(() => {
 });
 
 const getTableData = async (
-  params: QueryParams,
-): Promise<FetchResponse<Member> | undefined> => {
+  params: GetBrandListAssetQueryParameter,
+): Promise<FetchResponse<Member> | undefined | void> => {
   try {
-    const { data } = await UserServices.getUsers(params);
-
-    return data;
+    const test = await SettingBrandService.getBrandList(params);
+    console.log(test);
   } catch (error) {
     console.error(error);
   }
@@ -87,8 +114,8 @@ const getTableData = async (
 </script>
 
 <template>
-  <ExampleModuleHeader />
-  <ExampleModuleTableFilter />
+  <BrandHeader />
+  <BrandTableFilter />
   <DataTable
     :columns="tableColumns"
     :fetch-function="getTableData"

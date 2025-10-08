@@ -2,6 +2,7 @@
 import { shallowRef } from 'vue';
 import { MenuItem } from '@fewangsit/wangsvue-fats/menuitem';
 import {
+  Button,
   ButtonBulkAction,
   ButtonDownload,
   ButtonFilter,
@@ -26,15 +27,13 @@ const bulkAction: MenuItem[] = [
 </script>
 
 <template>
-  <div class="flex justify-end gap-4" data-wv-section="tabletoolbars">
-    <ButtonBulkAction
-      v-model:selected-data="dataSelected"
-      :options="bulkAction"
-      table-name="user-list"
-    />
-    <ButtonSearch class="ml-auto" table-name="user-list" />
-    <ButtonDownload file-name="Download" table-name="user-list" />
-    <ButtonFilter table-name="user-list" />
+  <div class="flex justify-end gap-2" data-wv-section="tabletoolbars">
+    <div class="flex gap-1">
+      <ButtonSearch class="ml-auto" table-name="user-list" />
+      <ButtonDownload file-name="Download" table-name="user-list" />
+      <ButtonFilter table-name="user-list" />
+    </div>
+    <Button icon="add" label="Brand" />
   </div>
 
   <DialogDeleteUser

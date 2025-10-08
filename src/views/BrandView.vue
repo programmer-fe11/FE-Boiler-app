@@ -2,16 +2,19 @@
 import { onMounted } from 'vue';
 import { useBreadcrumbStore } from '@/store';
 import { BreadcrumbMenu } from '@fewangsit/wangsvue-fats/breadcrumb';
-import ExampleModule from '@/components/modules/ExampleModule/ExampleModule.vue';
+import BrandModule from '@/components/modules/BrandModule/BrandModule.vue';
 
 const { setBreadcrumbs } = useBreadcrumbStore();
 
 const menus: BreadcrumbMenu[] = [
   {
-    name: 'Wangs',
+    name: 'Settings',
   },
   {
-    name: 'Home',
+    name: 'Asset',
+  },
+  {
+    name: 'Brand',
   },
 ];
 
@@ -21,5 +24,5 @@ onMounted(() => {
 </script>
 
 <template>
-  <ExampleModule />
+  <BrandModule />
 </template>
