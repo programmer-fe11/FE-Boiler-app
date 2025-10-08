@@ -24,15 +24,22 @@ const showDeleteUserDialog = shallowRef<boolean>(false);
 
 const singleAction: MenuItem[] = [
   {
+    label: 'Edit',
+    icon: 'edit',
+    command: (): void => {
+      console.log('test');
+    },
+  },
+  {
     label: 'Detail',
-    icon: 'checkbox-blank-circle',
+    icon: 'file-info',
     command: (): void => {
       router.push('/detail');
     },
   },
   {
     label: 'Delete User',
-    icon: 'checkbox-blank-circle',
+    icon: 'delete-bin',
     danger: true,
     command: (): void => {
       showDeleteUserDialog.value = true;
