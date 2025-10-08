@@ -1,9 +1,7 @@
 <script setup lang="ts">
 import { shallowRef } from 'vue';
-import { MenuItem } from '@fewangsit/wangsvue-fats/menuitem';
 import {
   Button,
-  ButtonBulkAction,
   ButtonDownload,
   ButtonFilter,
   ButtonSearch,
@@ -13,25 +11,14 @@ import DialogDeleteUser from './DialogDeleteUser/DialogDeleteUser.vue';
 
 const dataSelected = shallowRef<Member[]>([]);
 const showDeleteUserDialog = shallowRef<boolean>(false);
-
-const bulkAction: MenuItem[] = [
-  {
-    label: 'Delete User',
-    icon: 'checkbox-blank-circle',
-    danger: true,
-    command: (): void => {
-      showDeleteUserDialog.value = true;
-    },
-  },
-];
 </script>
 
 <template>
   <div class="flex justify-end gap-2" data-wv-section="tabletoolbars">
     <div class="flex gap-1">
-      <ButtonSearch class="ml-auto" table-name="user-list" />
-      <ButtonDownload file-name="Download" table-name="user-list" />
-      <ButtonFilter table-name="user-list" />
+      <ButtonSearch class="ml-auto" table-name="brand" />
+      <ButtonFilter table-name="brand" />
+      <ButtonDownload file-name="Download" table-name="brand" />
     </div>
     <Button icon="add" label="Brand" />
   </div>

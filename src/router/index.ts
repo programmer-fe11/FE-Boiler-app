@@ -4,7 +4,7 @@ import { createRouter, createWebHistory, RouteRecordRaw } from 'vue-router';
 const routes: Readonly<RouteRecordRaw[]> = [
   {
     path: '/',
-    component: (): Promise<Component> => import('@/layout/BrandLayout.vue'),
+    component: (): Promise<Component> => import('@/layout/DefaultLayout.vue'),
     redirect: '/brand',
     children: [
       {

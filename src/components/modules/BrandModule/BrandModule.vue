@@ -1,11 +1,9 @@
 <script setup lang="ts">
 import { computed, shallowRef } from 'vue';
-import { Badge, BadgeGroup, DataTable } from '@fewangsit/wangsvue-fats';
+import { BadgeGroup, DataTable } from '@fewangsit/wangsvue-fats';
 import {
-  FetchResponse,
-  TableCellComponent,
-  QueryParams,
   TableColumn,
+  TableCellComponent,
 } from '@fewangsit/wangsvue-fats/datatable';
 import { MenuItem } from '@fewangsit/wangsvue-fats/menuitem';
 import { Member } from '@/types/member.type';
@@ -16,6 +14,10 @@ import BrandHeader from './BrandHeader.vue';
 
 import { GetBrandListAssetQueryParameter } from '@tagsamurai/fats-api-services/src/dto/settingsBrand.dto';
 import { SettingBrandService } from '@tagsamurai/fats-api-services';
+import { FetchListResponse } from '@tagsamurai/fats-api-services/src/types/fetchResponse.type';
+import { BrandList } from '@tagsamurai/fats-api-services/src/types/settingsBrand.type';
+import { Category, Model } from '@/types/brand.type';
+import { BadgeGroupProps } from '@fewangsit/wangsvue-fats/badgegroup';
 
 const selectedUser = shallowRef<Member>();
 const showDeleteUserDialog = shallowRef<boolean>(false);
@@ -41,72 +43,66 @@ const singleAction: MenuItem[] = [
 const tableColumns = computed<TableColumn[]>(() => {
   return [
     {
-      field: 'nickName',
+      field: 'name',
       header: 'Brand',
       sortable: true,
-      reorderable: false,
       fixed: true,
-      bodyComponent: (data: Member): TableCellComponent => ({
-        component: Badge,
-        props: {
-          label: data.nickName,
-        },
-      }),
     },
     {
-      field: 'email',
+      field: 'category',
       header: 'Category',
       sortable: true,
       fixed: true,
+      bodyComponent: (data): TableCellComponent => {
+        const categoryName = data.category.map((item: Category) => item.name);
+        return {
+          component: BadgeGroup,
+          props: {
+            labels: categoryName,
+            severity: 'primary',
+            limit: 2,
+          } as BadgeGroupProps,
+        };
+      },
     },
     {
-      field: 'teams',
+      field: 'models',
       header: 'Model/Type',
-      sortable: false,
-      bodyComponent: (data: Member): TableCellComponent => ({
-        component: BadgeGroup,
-        props: {
-          labels: data.teams,
-          limit: 2,
-          headerLabel: 'Teams',
-        },
-      }),
+      sortable: true,
+      fixed: true,
+      bodyComponent: (data): TableCellComponent => {
+        const modelName = data.models.map((model: Model) => model.name);
+        return {
+          component: BadgeGroup,
+          props: {
+            labels: modelName,
+            severity: 'dark',
+            limit: 2,
+          } as BadgeGroupProps,
+        };
+      },
     },
     {
-      field: 'Total Asset',
+      field: 'totalAssets',
       header: 'Total Asset',
-      sortable: false,
-      bodyComponent: (data: Member): TableCellComponent => ({
-        component: BadgeGroup,
-        props: {
-          labels: data.teams,
-          limit: 2,
-          headerLabel: 'Teams',
-        },
-      }),
+      sortable: true,
+      fixed: true,
     },
     {
-      field: 'Last Modified',
+      field: 'updatedAt',
       header: 'Last Modified',
-      sortable: false,
-      bodyComponent: (data: Member): TableCellComponent => ({
-        component: BadgeGroup,
-        props: {
-          labels: data.teams,
-          limit: 2,
-          headerLabel: 'Teams',
-        },
-      }),
+      sortable: true,
+      fixed: true,
     },
   ];
 });
 
 const getTableData = async (
   params: GetBrandListAssetQueryParameter,
-): Promise<FetchResponse<Member> | undefined | void> => {
+): Promise<FetchListResponse<BrandList> | undefined> => {
   try {
-    const test = await SettingBrandService.getBrandList(params);
-    console.log(test);
+    const { data } = await SettingBrandService.getBrandList(params);
+    return data;
   } catch (error) {
     console.error(error);
   }
@@ -123,7 +119,7 @@ const getTableData = async (
     @toggle-option="selectedUser = $event"
     data-key="_id"
     lazy
-    table-name="user-list"
+    table-name="brand"
     use-option
     use-paginator
   />

@@ -1,0 +1,147 @@
+{
+  "status": 200,
+  "message": "Success get brand!",
+  "data": {
+    "totalRecords": 368,
+    "data": [
+      {
+        "_id": "66582406e5a971d15a24f2d0",
+        "key": 365,
+        "name": "Acer",
+        "updatedAt": "2025-05-20T08:49:43.763Z",
+        "models": [
+          { "_id": "67b5b252197c83b0f87b26d2", "name": "a", "key": 550 },
+          { "_id": "67b5b252197c83b0f87b26d5", "name": "b", "key": 551 },
+          { "_id": "67b5b252197c83b0f87b26c9", "name": "c", "key": 547 },
+          { "_id": "67b5b252197c83b0f87b26cf", "name": "d", "key": 549 },
+          { "_id": "67b5b252197c83b0f87b26cc", "name": "e", "key": 548 }
+        ],
+        "totalAssets": 10,
+        "category": [
+          {
+            "_id": "66909fb666803935c8990279",
+            "name": "Alat Testing",
+            "key": 283
+          },
+          {
+            "_id": "66a05e31a8ca925d0b000f49",
+            "name": "Alias Name Baru 2",
+            "key": 298
+          },
+          {
+            "_id": "66a05e31a8ca925d0b000f6d",
+            "name": "Alias Name Baru 1",
+            "key": 299
+          },
+          {
+            "_id": "671affbecb5a3b0dce0e555e",
+            "name": "AAAAAAAAAAAAAAAAAA",
+            "key": 327
+          },
+          {
+            "_id": "6760f52a530f4272b41766c5",
+            "name": "AIR MUKA BUMI",
+            "key": 328
+          }
+        ]
+      },
+      {
+        "_id": "66582406e5a971d15a24f2d1",
+        "key": 366,
+        "name": "Asus",
+        "updatedAt": "2025-05-21T09:00:12.220Z",
+        "models": [
+          {
+            "_id": "67b5b252197c83b0f87b2701",
+            "name": "ROG Zephyrus",
+            "key": 560
+          },
+          { "_id": "67b5b252197c83b0f87b2702", "name": "VivoBook", "key": 561 },
+          {
+            "_id": "67b5b252197c83b0f87b2703",
+            "name": "TUF Gaming",
+            "key": 562
+          }
+        ],
+        "totalAssets": 8,
+        "category": [
+          { "_id": "66909fb666803935c899027a", "name": "Laptop", "key": 284 },
+          {
+            "_id": "66909fb666803935c899027b",
+            "name": "Peripheral",
+            "key": 285
+          }
+        ]
+      },
+      {
+        "_id": "66582406e5a971d15a24f2d2",
+        "key": 367,
+        "name": "Lenovo",
+        "updatedAt": "2025-05-25T10:20:31.100Z",
+        "models": [
+          {
+            "_id": "67b5b252197c83b0f87b2750",
+            "name": "ThinkPad X1",
+            "key": 570
+          },
+          {
+            "_id": "67b5b252197c83b0f87b2751",
+            "name": "IdeaPad Slim",
+            "key": 571
+          },
+          { "_id": "67b5b252197c83b0f87b2752", "name": "Legion 5", "key": 572 }
+        ],
+        "totalAssets": 14,
+        "category": [
+          {
+            "_id": "66909fb666803935c899027c",
+            "name": "Laptop Bisnis",
+            "key": 286
+          },
+          { "_id": "66909fb666803935c899027d", "name": "Gaming", "key": 287 }
+        ]
+      },
+      {
+        "_id": "66582406e5a971d15a24f2d3",
+        "key": 368,
+        "name": "HP",
+        "updatedAt": "2025-06-01T11:12:00.000Z",
+        "models": [
+          { "_id": "67b5b252197c83b0f87b2801", "name": "Pavilion", "key": 580 },
+          { "_id": "67b5b252197c83b0f87b2802", "name": "Omen", "key": 581 },
+          { "_id": "67b5b252197c83b0f87b2803", "name": "Envy", "key": 582 },
+          { "_id": "67b5b252197c83b0f87b2804", "name": "Spectre", "key": 583 }
+        ],
+        "totalAssets": 20,
+        "category": [
+          {
+            "_id": "66909fb666803935c899027e",
+            "name": "Laptop Premium",
+            "key": 288
+          },
+          { "_id": "66909fb666803935c899027f", "name": "Gaming", "key": 289 }
+        ]
+      },
+      {
+        "_id": "66582406e5a971d15a24f2d4",
+        "key": 369,
+        "name": "Dell",
+        "updatedAt": "2025-06-10T13:33:45.500Z",
+        "models": [
+          { "_id": "67b5b252197c83b0f87b2851", "name": "Inspiron", "key": 590 },
+          { "_id": "67b5b252197c83b0f87b2852", "name": "XPS", "key": 591 },
+          { "_id": "67b5b252197c83b0f87b2853", "name": "Alienware", "key": 592 }
+        ],
+        "totalAssets": 12,
+        "category": [
+          {
+            "_id": "66909fb666803935c8990280",
+            "name": "Workstation",
+            "key": 290
+          },
+          { "_id": "66909fb666803935c8990281", "name": "Gaming", "key": 291 }
+        ]
+      }
+    ]
+  }
+}
