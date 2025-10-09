@@ -1,0 +1,38 @@
+{
+  "status": 200,
+  "message": "Successfully retrieve category tree",
+  "data": [
+    {
+      "_id": "0",
+      "name": "All",
+      "code": "",
+      "children": [
+        {
+          "_id": "1963926292160057344",
+          "name": "Alat tulis kantor",
+          "code": "ATK",
+          "children": [
+            {
+              "_id": "1964635145667350528",
+              "name": "NEW CAT EDITED",
+              "code": "NCNC",
+              "children": []
+            },
+            {
+              "_id": "1963926438998446080",
+              "name": "Pensil",
+              "code": "PNSL",
+              "children": []
+            }
+          ]
+        },
+        {
+          "_id": "1967850506042740736",
+          "name": "Alutsista",
+          "code": "AST4",
+          "children": []
+        }
+      ]
+    }
+  ]
+}

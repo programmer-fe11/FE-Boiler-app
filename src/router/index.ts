@@ -17,13 +17,18 @@ const routes: Readonly<RouteRecordRaw[]> = [
         name: 'AnotherBrandView',
         component: (): Promise<Component> => import('@/views/BrandView2.vue'),
       },
-      {
-        path: 'detail',
-        name: 'BrandDetailView',
-        component: (): Promise<Component> =>
-          import('@/views/BrandDetailView.vue'),
-      },
+      // {
+      //   path: '/detail/:id',
+      //   name: 'BrandDetailView',
+      //   component: (): Promise<Component> =>
+      //     import('@/views/BrandDetailView.vue'),
+      // },
     ],
+  },
+  {
+    path: '/detail/:id',
+    name: 'BrandDetailView',
+    component: (): Promise<Component> => import('@/views/BrandDetailView.vue'),
   },
 ];
 

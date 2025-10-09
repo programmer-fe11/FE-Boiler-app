@@ -6,7 +6,6 @@ import {
   TableCellComponent,
 } from '@fewangsit/wangsvue-fats/datatable';
 import { MenuItem } from '@fewangsit/wangsvue-fats/menuitem';
-import { Member } from '@/types/member.type';
 import router from '@/router';
 import DialogDeleteUser from './DialogDeleteUser/DialogDeleteUser.vue';
 import BrandTableFilter from './BrandTableFilter.vue';
@@ -18,8 +17,9 @@ import { FetchListResponse } from '@tagsamurai/fats-api-services/src/types/fetch
 import { BrandList } from '@tagsamurai/fats-api-services/src/types/settingsBrand.type';
 import { Category, Model } from '@/types/brand.type';
 import { BadgeGroupProps } from '@fewangsit/wangsvue-fats/badgegroup';
+import { Brand } from '@tagsamurai/fats-api-services/src/types/importData.type';
 
-const selectedUser = shallowRef<Member>();
+const selectedBrand = shallowRef<Brand>();
 const showDeleteUserDialog = shallowRef<boolean>(false);
 
 const singleAction: MenuItem[] = [
@@ -34,7 +34,7 @@ const singleAction: MenuItem[] = [
     label: 'Detail',
     icon: 'file-info',
     command: (): void => {
-      router.push('/detail');
+      router.push(`/detail/${selectedBrand.value?._id}`);
     },
   },
   {
@@ -109,6 +109,7 @@ const getTableData = async (
 ): Promise<FetchListResponse<BrandList> | undefined> => {
   try {
     const { data } = await SettingBrandService.getBrandList(params);
+    console.log(data);
     return data;
   } catch (error) {
     console.error(error);
@@ -123,7 +124,7 @@ const getTableData = async (
     :columns="tableColumns"
     :fetch-function="getTableData"
     :options="singleAction"
-    @toggle-option="selectedUser = $event"
+    @toggle-option="selectedBrand = $event"
     data-key="_id"
     lazy
     table-name="brand"
@@ -132,7 +133,7 @@ const getTableData = async (
   />
   <DialogDeleteUser
     v-model:visible="showDeleteUserDialog"
-    :list="selectedUser ? [selectedUser] : []"
+    :list="selectedBrand ? [selectedBrand] : []"
     list-label="name"
   />
 </template>

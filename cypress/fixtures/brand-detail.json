@@ -1,0 +1,154 @@
+{
+  "status": 200,
+  "message": "Success get brands category and model list",
+  "data": {
+    "totalRecords": 5,
+    "data": [
+      {
+        "_id": "66582406e5a971d15a24f2d0",
+        "name": "Acer",
+        "category": {
+          "_id": "66909fb666803935c8990279",
+          "name": "Alat Testing",
+          "key": 283
+        },
+        "models": [
+          {
+            "_id": "67b5b252197c83b0f87b26c9",
+            "name": "c",
+            "key": 547,
+            "brand": "66582406e5a971d15a24f2d0",
+            "category": "66909fb666803935c8990279",
+            "createdAt": "2025-02-19T10:28:34.443Z",
+            "updatedAt": "2025-02-19T10:28:34.443Z",
+            "__v": 0
+          }
+        ]
+      },
+      {
+        "_id": "66582406e5a971d15a24f2d1",
+        "name": "Samsung",
+        "category": {
+          "_id": "66909fb666803935c8990280",
+          "name": "Elektronik",
+          "key": 284
+        },
+        "models": [
+          {
+            "_id": "67b5b252197c83b0f87b26ca",
+            "name": "Galaxy S24",
+            "key": 548,
+            "brand": "66582406e5a971d15a24f2d1",
+            "category": "66909fb666803935c8990280",
+            "createdAt": "2025-03-12T12:20:44.000Z",
+            "updatedAt": "2025-03-12T12:20:44.000Z",
+            "__v": 0
+          },
+          {
+            "_id": "67b5b252197c83b0f87b26cb",
+            "name": "Galaxy Z Fold 5",
+            "key": 549,
+            "brand": "66582406e5a971d15a24f2d1",
+            "category": "66909fb666803935c8990280",
+            "createdAt": "2025-03-14T08:31:22.000Z",
+            "updatedAt": "2025-03-14T08:31:22.000Z",
+            "__v": 0
+          }
+        ]
+      },
+      {
+        "_id": "66582406e5a971d15a24f2d2",
+        "name": "Asus",
+        "category": {
+          "_id": "66909fb666803935c8990281",
+          "name": "Laptop",
+          "key": 285
+        },
+        "models": [
+          {
+            "_id": "67b5b252197c83b0f87b26cc",
+            "name": "ROG Strix G15",
+            "key": 550,
+            "brand": "66582406e5a971d15a24f2d2",
+            "category": "66909fb666803935c8990281",
+            "createdAt": "2025-03-20T10:00:00.000Z",
+            "updatedAt": "2025-03-20T10:00:00.000Z",
+            "__v": 0
+          },
+          {
+            "_id": "67b5b252197c83b0f87b26cd",
+            "name": "TUF Gaming F17",
+            "key": 551,
+            "brand": "66582406e5a971d15a24f2d2",
+            "category": "66909fb666803935c8990281",
+            "createdAt": "2025-03-21T15:10:32.000Z",
+            "updatedAt": "2025-03-21T15:10:32.000Z",
+            "__v": 0
+          }
+        ]
+      },
+      {
+        "_id": "66582406e5a971d15a24f2d3",
+        "name": "HP",
+        "category": {
+          "_id": "66909fb666803935c8990282",
+          "name": "Printer",
+          "key": 286
+        },
+        "models": [
+          {
+            "_id": "67b5b252197c83b0f87b26ce",
+            "name": "DeskJet 2700",
+            "key": 552,
+            "brand": "66582406e5a971d15a24f2d3",
+            "category": "66909fb666803935c8990282",
+            "createdAt": "2025-03-25T09:00:00.000Z",
+            "updatedAt": "2025-03-25T09:00:00.000Z",
+            "__v": 0
+          },
+          {
+            "_id": "67b5b252197c83b0f87b26cf",
+            "name": "LaserJet Pro M404dn",
+            "key": 553,
+            "brand": "66582406e5a971d15a24f2d3",
+            "category": "66909fb666803935c8990282",
+            "createdAt": "2025-03-26T14:40:00.000Z",
+            "updatedAt": "2025-03-26T14:40:00.000Z",
+            "__v": 0
+          }
+        ]
+      },
+      {
+        "_id": "66582406e5a971d15a24f2d4",
+        "name": "Lenovo",
+        "category": {
+          "_id": "66909fb666803935c8990283",
+          "name": "Komputer",
+          "key": 287
+        },
+        "models": [
+          {
+            "_id": "67b5b252197c83b0f87b26d0",
+            "name": "ThinkPad X1 Carbon",
+            "key": 554,
+            "brand": "66582406e5a971d15a24f2d4",
+            "category": "66909fb666803935c8990283",
+            "createdAt": "2025-04-01T08:00:00.000Z",
+            "updatedAt": "2025-04-01T08:00:00.000Z",
+            "__v": 0
+          },
+          {
+            "_id": "67b5b252197c83b0f87b26d1",
+            "name": "IdeaPad 5",
+            "key": 555,
+            "brand": "66582406e5a971d15a24f2d4",
+            "category": "66909fb666803935c8990283",
+            "createdAt": "2025-04-02T11:45:00.000Z",
+            "updatedAt": "2025-04-02T11:45:00.000Z",
+            "__v": 0
+          }
+        ]
+      }
+    ]
+  }
+}
