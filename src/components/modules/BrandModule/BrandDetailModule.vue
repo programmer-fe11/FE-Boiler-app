@@ -1,13 +1,7 @@
 <script setup lang="ts">
 import { Icon, DataTable, Badge, BadgeGroup } from '@fewangsit/wangsvue-fats/';
 import { SettingBrandService } from '@tagsamurai/fats-api-services';
-import {
-  Component,
-  computed,
-  onBeforeUnmount,
-  onMounted,
-  shallowRef,
-} from 'vue';
+import { computed, onBeforeUnmount, onMounted, shallowRef } from 'vue';
 import { FetchListResponse } from '@tagsamurai/fats-api-services/src/types/fetchResponse.type';
 import {
   BrandListAsset,
@@ -23,10 +17,10 @@ import {
   TableCellComponent,
   TableColumn,
 } from '@fewangsit/wangsvue-fats/datatable';
-import { AxiosResponse } from 'axios';
+
 import { BadgeGroupProps } from '@fewangsit/wangsvue-fats/badgegroup';
 import { BadgeProps } from '@fewangsit/wangsvue-fats/badge';
-import { Category } from '@/types/brand.type';
+
 import { Image } from '@fewangsit/wangsvue-fats';
 import { ImageProps } from '@fewangsit/wangsvue-fats/image';
 
@@ -48,6 +42,7 @@ onMounted(() => {
 onBeforeUnmount(() => {
   document.body.classList.replace('bg-white', 'bg-grayscale-100');
 });
+
 const route = useRoute();
 
 const showCategoryList = shallowRef<boolean>(false);
@@ -151,7 +146,6 @@ const getDetail = async (
     route.params.id as string,
     params,
   );
-  console.log(data);
   return data;
 };
 
@@ -162,10 +156,8 @@ const getRelatedAsset = async (
     route.params.id as string,
     params,
   );
-  console.log(data);
   return data;
 };
-getRelatedAsset({});
 </script>
 
 <template>

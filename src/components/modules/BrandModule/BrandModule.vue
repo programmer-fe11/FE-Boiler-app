@@ -26,9 +26,7 @@ const singleAction: MenuItem[] = [
   {
     label: 'Edit',
     icon: 'edit',
-    command: (): void => {
-      console.log('test');
-    },
+    command: (): void => {},
   },
   {
     label: 'Detail',
@@ -109,7 +107,7 @@ const getTableData = async (
 ): Promise<FetchListResponse<BrandList> | undefined> => {
   try {
     const { data } = await SettingBrandService.getBrandList(params);
-    console.log(data);
+
     return data;
   } catch (error) {
     console.error(error);
