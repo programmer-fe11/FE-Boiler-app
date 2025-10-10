@@ -1,12 +1,24 @@
 <script setup lang="ts">
 import { Icon, DataTable, Badge, BadgeGroup } from '@fewangsit/wangsvue-fats/';
 import { SettingBrandService } from '@tagsamurai/fats-api-services';
-import { computed, onBeforeUnmount, onMounted, shallowRef } from 'vue';
+import {
+  Component,
+  computed,
+  onBeforeUnmount,
+  onMounted,
+  shallowRef,
+} from 'vue';
 import { FetchListResponse } from '@tagsamurai/fats-api-services/src/types/fetchResponse.type';
-import { BrandListCategory } from '@tagsamurai/fats-api-services/src/types/settingsBrand.type';
+import {
+  BrandListAsset,
+  BrandListCategory,
+} from '@tagsamurai/fats-api-services/src/types/settingsBrand.type';
 import { useRoute } from 'vue-router';
 
-import { GetBrandListCategoryQueryParameter } from '@tagsamurai/fats-api-services/src/dto/settingsBrand.dto';
+import {
+  GetBrandListAssetQueryParameter,
+  GetBrandListCategoryQueryParameter,
+} from '@tagsamurai/fats-api-services/src/dto/settingsBrand.dto';
 import {
   TableCellComponent,
   TableColumn,
@@ -15,6 +27,8 @@ import { AxiosResponse } from 'axios';
 import { BadgeGroupProps } from '@fewangsit/wangsvue-fats/badgegroup';
 import { BadgeProps } from '@fewangsit/wangsvue-fats/badge';
 import { Category } from '@/types/brand.type';
+import { Image } from '@fewangsit/wangsvue-fats';
+import { ImageProps } from '@fewangsit/wangsvue-fats/image';
 
 type BrandModel = {
   _id: string;
@@ -76,6 +90,60 @@ const tableColumnDetail = computed<TableColumn[]>(() => {
   ];
 });
 
+const tableColumnRelatedAsset = computed<TableColumn[]>(() => {
+  return [
+    {
+      field: 'assets',
+      header: 'Photo',
+      sortable: true,
+      fixed: true,
+      bodyComponent: (data): TableCellComponent => {
+        const photo = data.assets.assetImageSmall;
+        return {
+          component: Image,
+          props: {
+            width: 28,
+            src: photo,
+          } as ImageProps,
+        };
+      },
+    },
+    { field: 'name', header: 'Name', sortable: true, fixed: true },
+    {
+      field: 'assets',
+      header: 'Model/Type',
+      sortable: true,
+      fixed: true,
+      bodyComponent: (data): TableCellComponent => {
+        const model = data.assets.model.name;
+        return {
+          component: Badge,
+          props: { label: model, severity: 'dark' } as BadgeProps,
+        };
+      },
+    },
+    {
+      field: 'assets',
+      header: 'Group',
+      sortable: true,
+      fixed: true,
+      bodyComponent: (data): TableCellComponent => {
+        const group = data.assets.group.name;
+        return {
+          component: Badge,
+          props: { label: group, severity: 'primary' } as BadgeProps,
+        };
+      },
+    },
+    {
+      field: 'assets.updatedAt',
+      header: 'Last Modified',
+      sortable: true,
+      fixed: true,
+    },
+  ];
+});
+
 const getDetail = async (
   params: GetBrandListCategoryQueryParameter,
 ): Promise<FetchListResponse<BrandListCategory>> => {
@@ -86,6 +154,18 @@ const getDetail = async (
   console.log(data);
   return data;
 };
+
+const getRelatedAsset = async (
+  params: GetBrandListAssetQueryParameter,
+): Promise<FetchListResponse<BrandListAsset>> => {
+  const { data } = await SettingBrandService.getBrandListAsset(
+    route.params.id as string,
+    params,
+  );
+  console.log(data);
+  return data;
+};
+getRelatedAsset({});
 </script>
 
 <template>
@@ -109,6 +189,7 @@ const getDetail = async (
       :fetch-function="getDetail"
     />
     <div
+      @click="showRelatedAsset = !showRelatedAsset"
       class="w-full cursor-pointer flex justify-between text-xs items-center font-medium bg-primary-50 p-2 rounded-lg"
     >
       Related Asset
@@ -118,5 +199,10 @@ const getDetail = async (
         class="text-black w-6 h-6 border transition-all"
       />
     </div>
+    <DataTable
+      v-show="showRelatedAsset"
+      :columns="tableColumnRelatedAsset"
+      :fetch-function="getRelatedAsset"
+    />
   </div>
 </template>

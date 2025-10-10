@@ -8,6 +8,9 @@ describe('/home', () => {
     cy.intercept('GET', '**/v2/brands/**/list-category', {
       fixture: 'brand-detail',
     });
+    cy.intercept('GET', '**/v2/brands/**/list-asset', {
+      fixture: 'brand-detail-asset',
+    });
   });
 
   it('should have correct breadcrumb', () => {

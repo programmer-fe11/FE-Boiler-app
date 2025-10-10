@@ -1,0 +1,289 @@
+{
+  "status": 200,
+  "message": "Success get brands asset list",
+  "data": {
+    "totalRecords": 10,
+    "data": [
+      {
+        "name": "Acer",
+        "assets": {
+          "name": {
+            "_id": "6788d08698465a7644e776b7",
+            "nameWithSequence": "A - 1559",
+            "name": "A",
+            "key": 117,
+            "aliasCode": "",
+            "nameCode": "TEZ"
+          },
+          "group": {
+            "_id": "67cea0e6bf422336b916c179",
+            "name": "aa112",
+            "key": 493
+          },
+          "model": {
+            "_id": "67b5b252197c83b0f87b26d5",
+            "name": "b",
+            "key": 551
+          },
+          "updatedAt": "2025-05-08T04:26:00.329Z",
+          "assetImageSmall": "https://tse3.mm.bing.net/th/id/OIP.5PQzJmuDO0MLD9n8pjy-aQHaEy?pid=Api&P=0&h=220",
+          "assetImageMedium": "https://tse3.mm.bing.net/th/id/OIP.5PQzJmuDO0MLD9n8pjy-aQHaEy?pid=Api&P=0&h=220",
+          "assetImageBig": "https://tse3.mm.bing.net/th/id/OIP.5PQzJmuDO0MLD9n8pjy-aQHaEy?pid=Api&P=0&h=220"
+        },
+        "sequence": 1559
+      },
+      {
+        "name": "Asus",
+        "assets": {
+          "name": {
+            "_id": "6788d08698465a7644e776b8",
+            "nameWithSequence": "B - 1560",
+            "name": "B",
+            "key": 118,
+            "aliasCode": "",
+            "nameCode": "QWE"
+          },
+          "group": {
+            "_id": "67cea0e6bf422336b916c180",
+            "name": "bb223",
+            "key": 494
+          },
+          "model": {
+            "_id": "67b5b252197c83b0f87b26d6",
+            "name": "c",
+            "key": 552
+          },
+          "updatedAt": "2025-05-09T07:12:15.000Z",
+          "assetImageSmall": "https://tse1.mm.bing.net/th/id/OIP.2ACNl3OFBygG1PJ7eucThwHaIA?pid=Api&P=0&h=220",
+          "assetImageMedium": "https://tse1.mm.bing.net/th/id/OIP.2ACNl3OFBygG1PJ7eucThwHaIA?pid=Api&P=0&h=220",
+          "assetImageBig": "https://tse1.mm.bing.net/th/id/OIP.2ACNl3OFBygG1PJ7eucThwHaIA?pid=Api&P=0&h=220"
+        },
+        "sequence": 1560
+      },
+      {
+        "name": "Lenovo",
+        "assets": {
+          "name": {
+            "_id": "6788d08698465a7644e776b9",
+            "nameWithSequence": "C - 1561",
+            "name": "C",
+            "key": 119,
+            "aliasCode": "",
+            "nameCode": "LEN"
+          },
+          "group": {
+            "_id": "67cea0e6bf422336b916c181",
+            "name": "cc334",
+            "key": 495
+          },
+          "model": {
+            "_id": "67b5b252197c83b0f87b26d7",
+            "name": "d",
+            "key": 553
+          },
+          "updatedAt": "2025-05-10T02:45:33.000Z",
+          "assetImageSmall": "https://tse4.mm.bing.net/th/id/OIP._Bxf8vJC16T9rHkFYRa2ewHaEL?pid=Api&P=0&h=220",
+          "assetImageMedium": "https://tse4.mm.bing.net/th/id/OIP._Bxf8vJC16T9rHkFYRa2ewHaEL?pid=Api&P=0&h=220",
+          "assetImageBig": "https://tse4.mm.bing.net/th/id/OIP._Bxf8vJC16T9rHkFYRa2ewHaEL?pid=Api&P=0&h=220"
+        },
+        "sequence": 1561
+      },
+      {
+        "name": "HP",
+        "assets": {
+          "name": {
+            "_id": "6788d08698465a7644e776c0",
+            "nameWithSequence": "D - 1562",
+            "name": "D",
+            "key": 120,
+            "aliasCode": "",
+            "nameCode": "HPP"
+          },
+          "group": {
+            "_id": "67cea0e6bf422336b916c182",
+            "name": "dd445",
+            "key": 496
+          },
+          "model": {
+            "_id": "67b5b252197c83b0f87b26d8",
+            "name": "e",
+            "key": 554
+          },
+          "updatedAt": "2025-05-11T05:21:40.000Z",
+          "assetImageSmall": "https://tse4.mm.bing.net/th/id/OIP.fEiiz4pJwc0al-rZWSsSCAHaFu?pid=Api&P=0&h=220",
+          "assetImageMedium": "https://tse4.mm.bing.net/th/id/OIP.fEiiz4pJwc0al-rZWSsSCAHaFu?pid=Api&P=0&h=220",
+          "assetImageBig": "https://tse4.mm.bing.net/th/id/OIP.fEiiz4pJwc0al-rZWSsSCAHaFu?pid=Api&P=0&h=220"
+        },
+        "sequence": 1562
+      },
+      {
+        "name": "Dell",
+        "assets": {
+          "name": {
+            "_id": "6788d08698465a7644e776c1",
+            "nameWithSequence": "E - 1563",
+            "name": "E",
+            "key": 121,
+            "aliasCode": "",
+            "nameCode": "DEL"
+          },
+          "group": {
+            "_id": "67cea0e6bf422336b916c183",
+            "name": "ee556",
+            "key": 497
+          },
+          "model": {
+            "_id": "67b5b252197c83b0f87b26d9",
+            "name": "f",
+            "key": 555
+          },
+          "updatedAt": "2025-05-12T06:40:12.000Z",
+          "assetImageSmall": "https://tse4.mm.bing.net/th/id/OIP.GE_YDG0rgR0tGfkVFlssoQHaEw?pid=Api&P=0&h=220",
+          "assetImageMedium": "https://tse4.mm.bing.net/th/id/OIP.GE_YDG0rgR0tGfkVFlssoQHaEw?pid=Api&P=0&h=220",
+          "assetImageBig": "https://tse4.mm.bing.net/th/id/OIP.GE_YDG0rgR0tGfkVFlssoQHaEw?pid=Api&P=0&h=220"
+        },
+        "sequence": 1563
+      },
+      {
+        "name": "MSI",
+        "assets": {
+          "name": {
+            "_id": "6788d08698465a7644e776c2",
+            "nameWithSequence": "F - 1564",
+            "name": "F",
+            "key": 122,
+            "aliasCode": "",
+            "nameCode": "MSI"
+          },
+          "group": {
+            "_id": "67cea0e6bf422336b916c184",
+            "name": "ff667",
+            "key": 498
+          },
+          "model": {
+            "_id": "67b5b252197c83b0f87b26da",
+            "name": "g",
+            "key": 556
+          },
+          "updatedAt": "2025-05-13T09:15:55.000Z",
+          "assetImageSmall": "https://tse2.mm.bing.net/th/id/OIP.h29GW8pX32ONehf6dW6EwQHaEK?pid=Api&P=0&h=220",
+          "assetImageMedium": "https://tse2.mm.bing.net/th/id/OIP.h29GW8pX32ONehf6dW6EwQHaEK?pid=Api&P=0&h=220",
+          "assetImageBig": "https://tse2.mm.bing.net/th/id/OIP.h29GW8pX32ONehf6dW6EwQHaEK?pid=Api&P=0&h=220"
+        },
+        "sequence": 1564
+      },
+      {
+        "name": "Apple",
+        "assets": {
+          "name": {
+            "_id": "6788d08698465a7644e776c3",
+            "nameWithSequence": "G - 1565",
+            "name": "G",
+            "key": 123,
+            "aliasCode": "",
+            "nameCode": "APL"
+          },
+          "group": {
+            "_id": "67cea0e6bf422336b916c185",
+            "name": "gg778",
+            "key": 499
+          },
+          "model": {
+            "_id": "67b5b252197c83b0f87b26db",
+            "name": "h",
+            "key": 557
+          },
+          "updatedAt": "2025-05-14T08:33:20.000Z",
+          "assetImageSmall": "https://tse4.mm.bing.net/th/id/OIP.zj5R5u7fmvssuGCl0hkPDgHaEK?pid=Api&P=0&h=220",
+          "assetImageMedium": "https://tse4.mm.bing.net/th/id/OIP.zj5R5u7fmvssuGCl0hkPDgHaEK?pid=Api&P=0&h=220",
+          "assetImageBig": "https://tse4.mm.bing.net/th/id/OIP.zj5R5u7fmvssuGCl0hkPDgHaEK?pid=Api&P=0&h=220"
+        },
+        "sequence": 1565
+      },
+      {
+        "name": "Samsung",
+        "assets": {
+          "name": {
+            "_id": "6788d08698465a7644e776c4",
+            "nameWithSequence": "H - 1566",
+            "name": "H",
+            "key": 124,
+            "aliasCode": "",
+            "nameCode": "SAM"
+          },
+          "group": {
+            "_id": "67cea0e6bf422336b916c186",
+            "name": "hh889",
+            "key": 500
+          },
+          "model": {
+            "_id": "67b5b252197c83b0f87b26dc",
+            "name": "i",
+            "key": 558
+          },
+          "updatedAt": "2025-05-15T03:45:00.000Z",
+          "assetImageSmall": "https://tse1.mm.bing.net/th/id/OIP.kmWWz-AdMxlWzGdoBf_llgHaFI?pid=Api&P=0&h=220",
+          "assetImageMedium": "https://tse1.mm.bing.net/th/id/OIP.kmWWz-AdMxlWzGdoBf_llgHaFI?pid=Api&P=0&h=220",
+          "assetImageBig": "https://tse1.mm.bing.net/th/id/OIP.kmWWz-AdMxlWzGdoBf_llgHaFI?pid=Api&P=0&h=220"
+        },
+        "sequence": 1566
+      },
+      {
+        "name": "Toshiba",
+        "assets": {
+          "name": {
+            "_id": "6788d08698465a7644e776c5",
+            "nameWithSequence": "I - 1567",
+            "name": "I",
+            "key": 125,
+            "aliasCode": "",
+            "nameCode": "TOS"
+          },
+          "group": {
+            "_id": "67cea0e6bf422336b916c187",
+            "name": "ii990",
+            "key": 501
+          },
+          "model": {
+            "_id": "67b5b252197c83b0f87b26dd",
+            "name": "j",
+            "key": 559
+          },
+          "updatedAt": "2025-05-16T07:58:41.000Z",
+          "assetImageSmall": "https://tse3.mm.bing.net/th/id/OIP.3yY7qFQW6av8mvMjajayXwHaE0?pid=Api&P=0&h=220",
+          "assetImageMedium": "https://tse3.mm.bing.net/th/id/OIP.3yY7qFQW6av8mvMjajayXwHaE0?pid=Api&P=0&h=220",
+          "assetImageBig": "https://tse3.mm.bing.net/th/id/OIP.3yY7qFQW6av8mvMjajayXwHaE0?pid=Api&P=0&h=220"
+        },
+        "sequence": 1567
+      },
+      {
+        "name": "Gigabyte",
+        "assets": {
+          "name": {
+            "_id": "6788d08698465a7644e776c6",
+            "nameWithSequence": "J - 1568",
+            "name": "J",
+            "key": 126,
+            "aliasCode": "",
+            "nameCode": "GIG"
+          },
+          "group": {
+            "_id": "67cea0e6bf422336b916c188",
+            "name": "jj101",
+            "key": 502
+          },
+          "model": {
+            "_id": "67b5b252197c83b0f87b26de",
+            "name": "k",
+            "key": 560
+          },
+          "updatedAt": "2025-05-17T11:09:09.000Z",
+          "assetImageSmall": "https://tse3.mm.bing.net/th/id/OIP.3yY7qFQW6av8mvMjajayXwHaE0?pid=Api&P=0&h=220",
+          "assetImageMedium": "https://tse3.mm.bing.net/th/id/OIP.3yY7qFQW6av8mvMjajayXwHaE0?pid=Api&P=0&h=220",
+          "assetImageBig": "https://tse3.mm.bing.net/th/id/OIP.3yY7qFQW6av8mvMjajayXwHaE0?pid=Api&P=0&h=220"
+        },
+        "sequence": 1568
+      }
+    ]
+  }
+}
